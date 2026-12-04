@@ -24,7 +24,7 @@ export interface ServiceItem {
   tags: string[];
 }
 
-export type ProjectCategory = 'All' | 'Web App' | 'FinTech & Backend' | 'QA & DevOps' | 'PWA & Mobile';
+export type ProjectCategory = 'All' | 'Web App' | 'Desktop & Backend' | 'QA & DevOps' | 'PWA & Mobile';
 
 export interface ProjectItem {
   id: string;
@@ -67,7 +67,7 @@ export const PORTFOLIO_DATA = {
     firstName: 'Maleesha',
     lastName: 'Jayasiri',
     monogram: 'MJ',
-    subtitle: 'Final-Year Software Engineering Undergraduate | FinTech, QA & DevOps',
+    subtitle: 'Final-Year Software Engineering Undergraduate | DevOps, QA, Automation & Agentic AI',
     location: 'Kegalle, Sri Lanka',
     email: 'malisha1125sjb@gmail.com',
     linkedinUrl: 'https://www.linkedin.com/in/maleesha-jayasiri',
@@ -76,17 +76,17 @@ export const PORTFOLIO_DATA = {
     // Optional: Add a Web3Forms access key here, or leave empty to send directly via FormSubmit AJAX
     web3formsAccessKey: '',
     roles: [
-      'Software Quality Assurance',
-      'Banking & FinTech Systems',
-      'n8n & Workflow Automation',
-      'Full-Stack Developer',
       'DevOps & CI/CD Enthusiast',
+      'Software Quality Assurance',
+      'n8n & Agentic AI Automation',
+      'Full-Stack Developer',
+      'Banking & IT Operations',
     ],
     heroBio:
-      'Final-year BSc (Hons) Software Engineering undergraduate bridging Core Banking Systems (Finacle CBS) with modern software development, Quality Assurance, n8n workflow automation, and CI/CD pipelines.',
+      'Final-year BSc (Hons) Software Engineering undergraduate focused on DevOps, Software Quality Assurance, n8n workflow automation, and Agentic AI — backed by hands-on academic projects and prior banking experience.',
     heroPills: ['Analytical Thinking', 'Attention to Detail', 'Team Collaboration', 'Data Accuracy'],
     stats: [
-      { value: '6+', label: 'Projects' },
+      { value: '5+', label: 'Projects' },
       { value: '15+', label: 'Tech Stack' },
       { value: '1+ Yr', label: 'Banking & Tech' },
     ],
@@ -94,14 +94,14 @@ export const PORTFOLIO_DATA = {
 
   about: {
     heading: "Hi, I'm Maleesha Jayasiri",
-    roleLine: 'Software Engineering Undergraduate · Banking Tech · QA & DevOps',
+    roleLine: 'Software Engineering Undergraduate · DevOps · QA & Automation',
     bio:
-      'I am a final-year BSc (Hons) Software Engineering student at Cardiff Metropolitan University (ICBT Campus) with practical banking sector experience at Sampath Bank PLC, alongside FinTech software engineering simulation experience with J.P. Morgan Chase & Co. I thrive at the intersection of reliable financial systems, software quality assurance, full-stack engineering, and automated DevOps pipelines.',
+      'I am a final-year BSc (Hons) Software Engineering student at Cardiff Metropolitan University (ICBT Campus) focused on DevOps, Software Quality Assurance, workflow automation (n8n), and Agentic AI. Through practical academic projects I have worked with Docker, GitHub Actions CI/CD, testing, and full-stack development, complemented by prior banking operations experience at Sampath Bank PLC and a software simulation with J.P. Morgan Chase & Co.',
     funFact:
-      'I bridge traditional Core Banking workflows (Finacle CBS) with modern containerized software & CI/CD automation!',
+      'I enjoy turning manual software and operational workflows into automated, containerized CI/CD pipelines and reliable systems!',
     highlights: [
       {
-        title: 'Banking & FinTech',
+        title: 'Banking Operations',
         desc: 'Hands-on exposure to Finacle Core Banking System, CMS & DMS workflows.',
         icon: 'landmark',
       },
@@ -112,7 +112,7 @@ export const PORTFOLIO_DATA = {
       },
       {
         title: 'DevOps & Automation',
-        desc: 'Docker containerization, GitHub Actions CI/CD & n8n workflow automation.',
+        desc: 'Docker, GitHub Actions CI/CD, n8n workflows & Agentic AI automation.',
         icon: 'workflow',
       },
       {
@@ -181,7 +181,7 @@ export const PORTFOLIO_DATA = {
       description: 'Quality assurance, n8n workflow automation, CI/CD pipelines, and Core Banking Systems.',
       skills: [
         { name: 'Software & Functional Testing', level: 88, badge: '✅' },
-        { name: 'n8n & Workflow Automation', level: 82, badge: '⚡' },
+        { name: 'n8n & Agentic AI Automation', level: 82, badge: '⚡' },
         { name: 'Docker & Docker Compose', level: 78, badge: '🐳' },
         { name: 'GitHub Actions (CI/CD)', level: 80, badge: '🚀' },
         { name: 'Git & GitHub', level: 88, badge: '🌿' },
@@ -206,20 +206,20 @@ export const PORTFOLIO_DATA = {
     },
     {
       number: '02',
-      title: 'Banking & FinTech Systems',
-      tagline: 'Domain-grounded workflows bridging Core Banking & modern APIs.',
+      title: 'Banking Operations & Systems',
+      tagline: 'Practical branch operations, data verification & core banking accuracy.',
       metric: 'Finacle',
       metricLabel: 'BANKING EXP',
       gradient: 'from-emerald-500 to-teal-600',
       description:
-        'Practical exposure to Finacle Core Banking System (CBS), Card Management System (CMS), Document Management System (DMS), and event-driven financial transaction processing.',
-      tags: ['Finacle CBS', 'CMS & DMS', 'Spring Boot', 'Apache Kafka', 'Data Integrity'],
+        'Hands-on banking sector experience operating Finacle Core Banking System (CBS), Card Management System (CMS), and Document Management System (DMS) with strict attention to data integrity and operational compliance.',
+      tags: ['Finacle CBS', 'CMS & DMS', 'Data Integrity', 'Account Operations', 'Compliance'],
     },
     {
       number: '03',
       title: 'Full-Stack Web Applications',
       tagline: 'Responsive, maintainable web platforms & Progressive Web Apps.',
-      metric: '6+',
+      metric: '5+',
       metricLabel: 'PROJECTS BUILT',
       gradient: 'from-indigo-500 to-purple-600',
       description:
@@ -228,14 +228,14 @@ export const PORTFOLIO_DATA = {
     },
     {
       number: '04',
-      title: 'n8n, DevOps & CI/CD Automation',
-      tagline: 'Containerized deployments, n8n workflows & automated build-test pipelines.',
+      title: 'n8n, DevOps & Agentic Automation',
+      tagline: 'Containerized deployments, n8n workflows & automated CI/CD pipelines.',
       metric: 'n8n+CI',
       metricLabel: 'AUTOMATED',
       gradient: 'from-sky-500 to-indigo-600',
       description:
-        'Build automated n8n workflows and webhook integrations to streamline repetitive tasks, containerize multi-service apps with Docker & Docker Compose, and automate testing via GitHub Actions.',
-      tags: ['n8n', 'Automation Workflows', 'Docker', 'Docker Compose', 'GitHub Actions'],
+        'Build automated n8n workflows, Agentic AI integrations, and webhook pipelines to streamline repetitive tasks, containerize multi-service apps with Docker & Docker Compose, and automate testing via GitHub Actions.',
+      tags: ['n8n', 'Agentic AI', 'Docker', 'Docker Compose', 'GitHub Actions'],
     },
     {
       number: '05',
@@ -281,19 +281,8 @@ export const PORTFOLIO_DATA = {
       githubUrl: 'https://github.com/MaleeshaJayasiri111',
     },
     {
-      id: 'jpmorgan-fintech',
-      index: '02',
-      title: 'Financial Transaction Microservice',
-      category: 'FinTech & Backend',
-      description:
-        'Completed J.P. Morgan Chase & Co. Software Engineering Virtual Simulation (Forage). Engineered high-volume financial transaction workflows with Spring Boot, Apache Kafka event streaming, external REST API integration, Spring Data JPA, and H2 Database.',
-      image: '/projects/fintech-kafka.svg',
-      tech: ['Java', 'Spring Boot', 'Apache Kafka', 'REST APIs', 'Spring Data JPA', 'H2'],
-      githubUrl: 'https://github.com/MaleeshaJayasiri111',
-    },
-    {
       id: 'uni-event-pwa',
-      index: '03',
+      index: '02',
       title: 'University Event Management PWA',
       category: 'PWA & Mobile',
       description:
@@ -304,7 +293,7 @@ export const PORTFOLIO_DATA = {
     },
     {
       id: 'icbt-edu-portal',
-      index: '04',
+      index: '03',
       title: 'Educational Resources Sharing System',
       category: 'Web App',
       description:
@@ -315,7 +304,7 @@ export const PORTFOLIO_DATA = {
     },
     {
       id: 'mondy-cinema',
-      index: '05',
+      index: '04',
       title: 'Mondy Cinema Ticket Booking',
       category: 'Web App',
       description:
@@ -326,9 +315,9 @@ export const PORTFOLIO_DATA = {
     },
     {
       id: 'shoe-boutique-ims',
-      index: '06',
+      index: '05',
       title: 'Shoe Boutique Inventory System',
-      category: 'FinTech & Backend',
+      category: 'Desktop & Backend',
       description:
         'Automated retail store operations using Java Swing and Object-Oriented Programming principles with role-based access control, stock & sales tracking, and a secure PostgreSQL database tested end-to-end.',
       image: '/projects/inventory-system.svg',

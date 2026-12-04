@@ -223,7 +223,7 @@ export function CvModal({ open, onClose }: CvModalProps) {
               MALEESHA JAYASIRI
             </h1>
             <p className="text-[9.8pt] font-semibold text-slate-700">
-              Final-Year Software Engineering Undergraduate | QA, FinTech, DevOps &amp; n8n Automation
+              {personal.subtitle}
             </p>
             <p className="mt-1 text-[8.8pt] text-slate-700">
               {personal.email} &nbsp;|&nbsp; linkedin.com/in/maleesha-jayasiri &nbsp;|&nbsp;

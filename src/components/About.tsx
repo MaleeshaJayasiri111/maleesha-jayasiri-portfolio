@@ -71,7 +71,7 @@ export function About() {
                       {personal.location}
                     </span>
                     <span className="rounded-lg bg-white/[0.05] px-2.5 py-1 text-[11px] text-slate-300 ring-1 ring-white/10">
-                      QA · FinTech · DevOps
+                      DevOps · QA · Automation
                     </span>
                   </div>
                 </div>

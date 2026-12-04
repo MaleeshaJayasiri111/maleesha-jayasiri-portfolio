@@ -6,9 +6,9 @@ import { SectionHeader } from './SectionHeader';
 const CATEGORIES: ProjectCategory[] = [
   'All',
   'QA & DevOps',
-  'FinTech & Backend',
   'Web App',
   'PWA & Mobile',
+  'Desktop & Backend',
 ];
 
 export function Projects() {
