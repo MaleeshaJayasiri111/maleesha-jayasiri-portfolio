@@ -1,0 +1,14 @@
+# Dependencies & build output
+node_modules
+dist
+dist-ssr
+
+# Local & personal generated CV PDFs (keep private)
+updated-cvs/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.local

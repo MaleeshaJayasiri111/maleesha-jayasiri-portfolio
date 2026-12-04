@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#140b14" />
+  <circle cx="160" cy="120" r="180" fill="#fb923c" opacity="0.14" />
+  <circle cx="640" cy="390" r="180" fill="#f43f5e" opacity="0.14" />
+  <rect x="75" y="65" width="650" height="370" rx="20" fill="#1a101d" stroke="rgba(251,146,60,0.3)" />
+  <text x="110" y="112" fill="#fdba74" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800">Mondy Cinema · Seat Reservation</text>
+  <path d="M180 155 Q400 130 620 155" stroke="#fb923c" stroke-width="5" stroke-linecap="round" />
+  <text x="400" y="175" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="11">SCREEN THIS WAY</text>
+  <g transform="translate(215, 200)">
+    <rect x="0" y="0" width="38" height="32" rx="6" fill="#334155" />
+    <rect x="52" y="0" width="38" height="32" rx="6" fill="#334155" />
+    <rect x="104" y="0" width="38" height="32" rx="6" fill="#fb923c" />
+    <rect x="156" y="0" width="38" height="32" rx="6" fill="#fb923c" />
+    <rect x="208" y="0" width="38" height="32" rx="6" fill="#334155" />
+    <rect x="260" y="0" width="38" height="32" rx="6" fill="#334155" />
+    <rect x="312" y="0" width="38" height="32" rx="6" fill="#1e293b" />
+    <rect x="0" y="48" width="38" height="32" rx="6" fill="#1e293b" />
+    <rect x="52" y="48" width="38" height="32" rx="6" fill="#334155" />
+    <rect x="104" y="48" width="38" height="32" rx="6" fill="#334155" />
+    <rect x="156" y="48" width="38" height="32" rx="6" fill="#fb923c" />
+    <rect x="208" y="48" width="38" height="32" rx="6" fill="#334155" />
+    <rect x="260" y="48" width="38" height="32" rx="6" fill="#1e293b" />
+    <rect x="312" y="48" width="38" height="32" rx="6" fill="#334155" />
+  </g>
+  <rect x="190" y="330" width="420" height="62" rx="14" fill="#241528" stroke="rgba(251,146,60,0.35)" />
+  <text x="220" y="366" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">3 Seats Selected · 7:30 PM Show</text>
+  <rect x="480" y="343" width="110" height="36" rx="10" fill="#fb923c" />
+  <text x="535" y="366" text-anchor="middle" fill="#140b14" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800">Confirm</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071124" />
+      <stop offset="100%" stop-color="#0f1b38" />
+    </linearGradient>
+    <linearGradient id="acc1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg1)" />
+  <circle cx="150" cy="110" r="160" fill="#22d3ee" opacity="0.12" />
+  <circle cx="670" cy="410" r="180" fill="#818cf8" opacity="0.16" />
+  <rect x="65" y="55" width="670" height="390" rx="20" fill="#0b1224" stroke="rgba(255,255,255,0.12)" />
+  <rect x="65" y="55" width="670" height="44" rx="20" fill="#111a33" />
+  <circle cx="96" cy="77" r="6" fill="#f87171" />
+  <circle cx="118" cy="77" r="6" fill="#fbbf24" />
+  <circle cx="140" cy="77" r="6" fill="#34d399" />
+  <text x="400" y="82" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="13">docker-compose.yml · github/workflows/ci.yml</text>
+  <rect x="95" y="125" width="290" height="285" rx="14" fill="#111c36" stroke="rgba(34,211,238,0.28)" />
+  <text x="118" y="156" fill="#7dd3fc" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">ICBT Campus Ride Match</text>
+  <rect x="118" y="176" width="244" height="54" rx="10" fill="#0b1224" stroke="rgba(255,255,255,0.08)" />
+  <circle cx="142" cy="203" r="10" fill="#22d3ee" opacity="0.85" />
+  <text x="164" y="199" fill="#e2e8f0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600">Kandy → ICBT Campus</text>
+  <text x="164" y="216" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="11">08:00 AM · 3 Seats Open</text>
+  <rect x="118" y="242" width="244" height="54" rx="10" fill="#0b1224" stroke="rgba(255,255,255,0.08)" />
+  <circle cx="142" cy="269" r="10" fill="#818cf8" opacity="0.85" />
+  <text x="164" y="265" fill="#e2e8f0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600">Kegalle → ICBT Campus</text>
+  <text x="164" y="282" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="11">07:30 AM · Verified Driver</text>
+  <rect x="118" y="314" width="244" height="40" rx="10" fill="url(#acc1)" />
+  <text x="240" y="339" text-anchor="middle" fill="#06101f" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="800">Book Carpool Seat</text>
+  <rect x="410" y="125" width="295" height="132" rx="14" fill="#111c36" stroke="rgba(16,185,129,0.35)" />
+  <text x="434" y="156" fill="#34d399" font-family="monospace" font-size="13" font-weight="700">✓ CI Pipeline Passed</text>
+  <text x="434" y="182" fill="#cbd5e1" font-family="monospace" font-size="12">• Frontend React Build: OK</text>
+  <text x="434" y="205" fill="#cbd5e1" font-family="monospace" font-size="12">• Automated Tests: 100% Pass</text>
+  <text x="434" y="228" fill="#cbd5e1" font-family="monospace" font-size="12">• Docker Image Push: Ready</text>
+  <rect x="410" y="278" width="295" height="132" rx="14" fill="#111c36" stroke="rgba(129,140,248,0.3)" />
+  <text x="434" y="310" fill="#a5b4fc" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">Containerized Stack</text>
+  <rect x="434" y="328" width="118" height="30" rx="8" fill="rgba(34,211,238,0.14)" />
+  <text x="493" y="347" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="11">react-client</text>
+  <rect x="564" y="328" width="118" height="30" rx="8" fill="rgba(129,140,248,0.14)" />
+  <text x="623" y="347" text-anchor="middle" fill="#c7d2fe" font-family="monospace" font-size="11">node-api</text>
+  <rect x="434" y="366" width="248" height="28" rx="8" fill="rgba(16,185,129,0.12)" />
+  <text x="558" y="384" text-anchor="middle" fill="#6ee7b7" font-family="monospace" font-size="11">supabase-postgres · jira-agile</text>
+</svg>
