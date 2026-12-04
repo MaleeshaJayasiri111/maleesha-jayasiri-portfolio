@@ -36,20 +36,23 @@ export function App() {
 
   return (
     <div className="bg-grid-pattern relative min-h-screen">
-      <ParticleCanvas theme={currentTheme} />
-      <Navbar theme={currentTheme} onCycleTheme={cycleTheme} />
+      <div className="no-print">
+        <ParticleCanvas theme={currentTheme} />
+        <Navbar theme={currentTheme} onCycleTheme={cycleTheme} />
 
-      <main className="relative z-10">
-        <Hero onOpenCvModal={() => setCvModalOpen(true)} />
-        <About />
-        <Skills />
-        <Services />
-        <Projects />
-        <Experience onOpenCvModal={() => setCvModalOpen(true)} />
-        <Contact onOpenCvModal={() => setCvModalOpen(true)} />
-      </main>
+        <main className="relative z-10">
+          <Hero onOpenCvModal={() => setCvModalOpen(true)} />
+          <About />
+          <Skills />
+          <Services />
+          <Projects />
+          <Experience onOpenCvModal={() => setCvModalOpen(true)} />
+          <Contact onOpenCvModal={() => setCvModalOpen(true)} />
+        </main>
 
-      <PixelMascot />
+        <PixelMascot />
+      </div>
+
       <CvModal open={cvModalOpen} onClose={() => setCvModalOpen(false)} />
     </div>
   );
