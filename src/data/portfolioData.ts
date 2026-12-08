@@ -278,7 +278,7 @@ export const PORTFOLIO_DATA = {
         'Served as Project Manager & DevOps/QA contributor for a campus ride-sharing platform. Containerized React frontend and Node.js backend via Docker Compose, implemented GitHub Actions CI for automated testing and image builds, and coordinated Agile sprints in Jira.',
       image: '/projects/carpooling.svg',
       tech: ['React', 'Node.js', 'Supabase', 'Docker', 'GitHub Actions', 'Jira'],
-      githubUrl: 'https://github.com/MaleeshaJayasiri111',
+      githubUrl: 'https://github.com/MaleeshaJayasiri111/icbt-carpool-system',
     },
     {
       id: 'uni-event-pwa',
@@ -289,7 +289,7 @@ export const PORTFOLIO_DATA = {
         'Engineered a mobile-first Progressive Web App using .NET Blazor WebAssembly for real-time campus event browsing and RSVP tracking, integrated with Firebase Authentication and Cloud Firestore for secure login and live synchronization.',
       image: '/projects/event-pwa.svg',
       tech: ['.NET Blazor WASM', 'C#', 'Firebase Auth', 'Firestore', 'PWA'],
-      githubUrl: 'https://github.com/MaleeshaJayasiri111',
+      githubUrl: 'https://github.com/MaleeshaJayasiri111/Campus-Event-App',
     },
     {
       id: 'icbt-edu-portal',
@@ -300,7 +300,7 @@ export const PORTFOLIO_DATA = {
         'Developed a centralized academic resource-sharing and quiz management web platform for ICBT Campus students, architected using the Incremental Process Model for maintainable scaling and intuitive access.',
       image: '/projects/edu-portal.svg',
       tech: ['PHP', 'JavaScript', 'CSS3', 'MySQL', 'Incremental Model'],
-      githubUrl: 'https://github.com/MaleeshaJayasiri111',
+      githubUrl: 'https://github.com/MaleeshaJayasiri111/ICBT-Notes-Hub',
     },
     {
       id: 'mondy-cinema',
@@ -311,7 +311,7 @@ export const PORTFOLIO_DATA = {
         'Built an interactive movie ticket reservation web application featuring real-time show scheduling and seat-booking workflows, validated through comprehensive functional testing to maximize reliability and user experience.',
       image: '/projects/cinema-booking.svg',
       tech: ['PHP', 'MySQL', 'JavaScript', 'HTML/CSS', 'Functional Testing'],
-      githubUrl: 'https://github.com/MaleeshaJayasiri111',
+      githubUrl: 'https://github.com/MaleeshaJayasiri111/MondyCinema-Movie-theatre',
     },
     {
       id: 'shoe-boutique-ims',
@@ -322,7 +322,7 @@ export const PORTFOLIO_DATA = {
         'Automated retail store operations using Java Swing and Object-Oriented Programming principles with role-based access control, stock & sales tracking, and a secure PostgreSQL database tested end-to-end.',
       image: '/projects/inventory-system.svg',
       tech: ['Java', 'Java Swing', 'PostgreSQL', 'OOP', 'RBAC'],
-      githubUrl: 'https://github.com/MaleeshaJayasiri111',
+      githubUrl: 'https://github.com/MaleeshaJayasiri111/CityStyle-Footwear-System',
     },
   ] as ProjectItem[],
 
