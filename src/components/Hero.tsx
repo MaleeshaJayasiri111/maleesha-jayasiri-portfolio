@@ -176,7 +176,7 @@ export function Hero({ onOpenCvModal }: HeroProps) {
             <span>⚡</span> n8n & Docker
           </div>
           <div
-            className="animate-float absolute top-[44%] -left-14 z-20 hidden rounded-xl bg-[#0b1224]/95 px-3 py-1.5 text-xs font-semibold text-emerald-300 shadow-xl ring-1 ring-emerald-400/30 backdrop-blur-md xl:flex xl:items-center xl:gap-1.5"
+            className="animate-float absolute -bottom-7 right-6 z-20 hidden rounded-xl bg-[#0b1224]/95 px-3 py-1.5 text-xs font-semibold text-emerald-300 shadow-xl ring-1 ring-emerald-400/30 backdrop-blur-md xl:flex xl:items-center xl:gap-1.5"
             style={{ animationDelay: '1.8s' }}
           >
             <span>🏦</span> Finacle CBS
@@ -188,7 +188,7 @@ export function Hero({ onOpenCvModal }: HeroProps) {
             <span>⚛️</span> React & Node
           </div>
           <div
-            className="animate-float absolute -bottom-7 left-12 z-20 hidden rounded-xl bg-[#0b1224]/95 px-3 py-1.5 text-xs font-semibold text-violet-300 shadow-xl ring-1 ring-violet-400/30 backdrop-blur-md sm:flex sm:items-center sm:gap-1.5"
+            className="animate-float absolute -bottom-7 left-10 z-20 hidden rounded-xl bg-[#0b1224]/95 px-3 py-1.5 text-xs font-semibold text-violet-300 shadow-xl ring-1 ring-violet-400/30 backdrop-blur-md sm:flex sm:items-center sm:gap-1.5"
             style={{ animationDelay: '3.4s' }}
           >
             <span>✅</span> QA Testing
@@ -226,7 +226,7 @@ export function Hero({ onOpenCvModal }: HeroProps) {
               <div className="flex gap-3">
                 <span className="w-4 select-none text-right text-slate-600">2</span>
                 <span className="pl-3">
-                  focus: <span className="text-emerald-300">'QA' | 'FinTech' | 'DevOps'</span>;
+                  focus: <span className="text-emerald-300">'DevOps' | 'QA' | 'Automation'</span>;
                 </span>
               </div>
               <div className="flex gap-3">
@@ -266,9 +266,10 @@ export function Hero({ onOpenCvModal }: HeroProps) {
               <div className="flex gap-3">
                 <span className="w-4 select-none text-right text-slate-600">9</span>
                 <span className="pl-3">
-                  stack: [<span className="text-emerald-300">'Java'</span>,{' '}
-                  <span className="text-emerald-300">'React'</span>,{' '}
-                  <span className="text-emerald-300">'Docker'</span>],
+                  stack: [<span className="text-emerald-300">'Docker'</span>,{' '}
+                  <span className="text-emerald-300">'n8n'</span>,{' '}
+                  <span className="text-emerald-300">'Java'</span>,{' '}
+                  <span className="text-emerald-300">'React'</span>],
                 </span>
               </div>
               <div className="flex gap-3">
@@ -283,14 +284,17 @@ export function Hero({ onOpenCvModal }: HeroProps) {
               </div>
               <div className="flex gap-3 pt-1">
                 <span className="w-4 select-none text-right text-slate-600">12</span>
-                <span className="text-slate-500">// ✦ type something below</span>
+                <span>
+                  <span className="text-purple-400">export default</span>{' '}
+                  <span className="text-sky-300">engineer</span>;
+                </span>
               </div>
               <div className="flex items-center gap-3">
                 <span className="w-4 select-none text-right text-slate-600">13</span>
                 <input
                   type="text"
                   value={isEditingCode ? customLine : ''}
-                  placeholder="click to type..."
+                  placeholder=""
                   onFocus={() => {
                     if (!isEditingCode) {
                       setIsEditingCode(true);
@@ -306,7 +310,7 @@ export function Hero({ onOpenCvModal }: HeroProps) {
 
             {/* Bottom Gradient Status Bar */}
             <div className="flex items-center justify-between bg-gradient-to-r from-[color:var(--accent-from)] to-[color:var(--accent-to)] px-4 py-1.5 text-[10px] font-bold text-slate-950">
-              <span>⚡ TS · Maleesha Portfolio</span>
+              <span>TS · maleesha.config.ts</span>
               <span>Ln 13, Col {colNumber} · UTF-8</span>
             </div>
           </div>
