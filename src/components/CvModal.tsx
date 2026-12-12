@@ -55,7 +55,7 @@ export function CvModal({ open, onClose }: CvModalProps) {
                 className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-gradient-to-r from-[color:var(--accent-from)] to-[color:var(--accent-to)] px-3.5 py-2 text-xs font-bold text-slate-950"
               >
                 <Printer className="h-3.5 w-3.5" />
-                <span>Print (1 Page)</span>
+                <span>Print / Save PDF</span>
               </button>
               <button
                 type="button"
@@ -216,62 +216,44 @@ export function CvModal({ open, onClose }: CvModalProps) {
           </div>
         </div>
 
-        {/* Dedicated Single-Page A4 Black-on-White Print Sheet */}
-        <div className="print-only-cv hidden text-[9.3pt] leading-[1.34] text-slate-900">
-          <div className="border-b-2 border-[#0f294a] pb-2 text-center">
-            <h1 className="text-[18pt] font-extrabold tracking-wide text-[#0f294a]">
+        {/* Dedicated Clean A4 Black-on-White Print Sheet (up to 2 spacious pages) */}
+        <div className="print-only-cv hidden text-[9.8pt] leading-[1.42] text-slate-900">
+          <div className="border-b-2 border-[#0f294a] pb-2.5 text-center">
+            <h1 className="text-[20pt] font-extrabold tracking-wide text-[#0f294a]">
               MALEESHA JAYASIRI
             </h1>
-            <p className="text-[9.8pt] font-semibold text-slate-700">
+            <p className="text-[10.4pt] font-semibold text-slate-700">
               {personal.subtitle}
             </p>
-            <p className="mt-1 text-[8.8pt] text-slate-700">
-              {personal.email} &nbsp;|&nbsp; linkedin.com/in/maleesha-jayasiri &nbsp;|&nbsp;
-              github.com/MaleeshaJayasiri111 &nbsp;|&nbsp; {personal.location}
+            <p className="mt-1 text-[9.2pt] text-slate-700">
+              {personal.email} &nbsp;|&nbsp; linkedin.com/in/maleesha-jayasiri &nbsp;|&nbsp;{' '}
+              {personal.location} &nbsp;|&nbsp; github.com/MaleeshaJayasiri111
             </p>
           </div>
 
-          <div className="mt-2.5">
-            <h2 className="border-b border-[#0f294a] pb-0.5 text-[9.5pt] font-bold uppercase tracking-wider text-[#0f294a]">
+          <div className="mt-3">
+            <h2 className="border-b-[1.5px] border-[#0f294a] pb-0.5 text-[10.2pt] font-bold uppercase tracking-wider text-[#0f294a]">
               Summary
             </h2>
-            <p className="mt-1 text-[8.8pt] text-slate-800">{about.bio}</p>
+            <p className="mt-1.5 text-[9.6pt] text-slate-800">{about.bio}</p>
           </div>
 
-          <div className="mt-2.5">
-            <h2 className="border-b border-[#0f294a] pb-0.5 text-[9.5pt] font-bold uppercase tracking-wider text-[#0f294a]">
-              Technical Skills &amp; Languages
+          <div className="mt-3.5">
+            <h2 className="border-b-[1.5px] border-[#0f294a] pb-0.5 text-[10.2pt] font-bold uppercase tracking-wider text-[#0f294a]">
+              Professional Experience
             </h2>
-            <div className="mt-1 space-y-0.5 text-[8.7pt] text-slate-800">
-              {skillCategories.map((cat) => (
-                <p key={cat.id}>
-                  <strong className="text-[#0f294a]">{cat.label}:</strong>{' '}
-                  {cat.skills.map((s) => s.name).join(', ')}
-                </p>
-              ))}
-              <p>
-                <strong className="text-[#0f294a]">Soft Skills:</strong>{' '}
-                {about.softSkills.join(', ')}
-              </p>
-            </div>
-          </div>
-
-          <div className="mt-2.5">
-            <h2 className="border-b border-[#0f294a] pb-0.5 text-[9.5pt] font-bold uppercase tracking-wider text-[#0f294a]">
-              Experience
-            </h2>
-            <div className="mt-1 space-y-1.5">
+            <div className="mt-1.5 space-y-2.5">
               {experiences.map((exp) => (
-                <div key={exp.company}>
-                  <div className="flex justify-between text-[9pt] font-bold text-slate-900">
+                <div key={exp.company} className="break-inside-avoid">
+                  <div className="flex justify-between text-[9.8pt] font-bold text-slate-900">
                     <span>
-                      {exp.role} — {exp.company}
+                      {exp.role} | {exp.company}
                     </span>
-                    <span className="text-[8.5pt] font-semibold text-slate-700">
+                    <span className="text-[9.2pt] font-semibold text-slate-700">
                       {exp.period}
                     </span>
                   </div>
-                  <ul className="mt-0.5 list-disc space-y-0.5 pl-4 text-[8.6pt] text-slate-800">
+                  <ul className="mt-1 list-disc space-y-0.5 pl-4 text-[9.3pt] text-slate-800">
                     {exp.highlights.map((h) => (
                       <li key={h}>{h}</li>
                     ))}
@@ -281,48 +263,74 @@ export function CvModal({ open, onClose }: CvModalProps) {
             </div>
           </div>
 
-          <div className="mt-2.5">
-            <h2 className="border-b border-[#0f294a] pb-0.5 text-[9.5pt] font-bold uppercase tracking-wider text-[#0f294a]">
-              Key Projects
+          <div className="mt-3.5">
+            <h2 className="border-b-[1.5px] border-[#0f294a] pb-0.5 text-[10.2pt] font-bold uppercase tracking-wider text-[#0f294a]">
+              Education
             </h2>
-            <ul className="mt-1 list-disc space-y-0.5 pl-4 text-[8.6pt] text-slate-800">
+            <div className="mt-1.5 space-y-1.5 text-[9.4pt] text-slate-800">
+              {education.map((edu) => (
+                <div key={edu.title} className="break-inside-avoid">
+                  <div className="flex justify-between font-bold text-slate-900">
+                    <span>{edu.title}</span>
+                    <span className="font-semibold text-slate-700">{edu.period}</span>
+                  </div>
+                  <div className="text-slate-700">{edu.institution}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="mt-3.5">
+            <h2 className="border-b-[1.5px] border-[#0f294a] pb-0.5 text-[10.2pt] font-bold uppercase tracking-wider text-[#0f294a]">
+              Projects
+            </h2>
+            <div className="mt-1.5 space-y-2">
               {projects.map((p) => (
-                <li key={p.id}>
-                  <strong>{p.title}</strong> ({p.tech.join(', ')}):{' '}
-                  {p.description.split('.')[0]}.
+                <div key={p.id} className="break-inside-avoid">
+                  <div className="text-[9.6pt] font-bold text-slate-900">
+                    {p.title} | {p.tech.join(', ')}
+                  </div>
+                  <p className="mt-0.5 text-[9.2pt] text-slate-800">{p.description}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="mt-3.5 break-inside-avoid">
+            <h2 className="border-b-[1.5px] border-[#0f294a] pb-0.5 text-[10.2pt] font-bold uppercase tracking-wider text-[#0f294a]">
+              Skills
+            </h2>
+            <div className="mt-1.5 grid grid-cols-2 gap-4 text-[9.2pt] text-slate-800">
+              <div className="space-y-1">
+                <div className="font-bold uppercase text-[#0f294a]">Technical Skills</div>
+                {skillCategories.map((cat) => (
+                  <p key={cat.id}>
+                    <strong>{cat.label}:</strong> {cat.skills.map((s) => s.name).join(', ')}
+                  </p>
+                ))}
+              </div>
+              <div>
+                <div className="font-bold uppercase text-[#0f294a]">Soft Skills</div>
+                <ul className="mt-1 list-disc space-y-0.5 pl-4">
+                  {about.softSkills.map((skill) => (
+                    <li key={skill}>{skill}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-3.5 break-inside-avoid">
+            <h2 className="border-b-[1.5px] border-[#0f294a] pb-0.5 text-[10.2pt] font-bold uppercase tracking-wider text-[#0f294a]">
+              Certifications &amp; Leadership
+            </h2>
+            <ul className="mt-1.5 list-disc space-y-0.5 pl-4 text-[9.2pt] text-slate-800">
+              {certifications.map((cert) => (
+                <li key={cert.title}>
+                  <strong>{cert.title}</strong> — {cert.issuer} ({cert.year})
                 </li>
               ))}
             </ul>
-          </div>
-
-          <div className="mt-2.5 grid grid-cols-2 gap-4">
-            <div>
-              <h2 className="border-b border-[#0f294a] pb-0.5 text-[9.5pt] font-bold uppercase tracking-wider text-[#0f294a]">
-                Education
-              </h2>
-              <div className="mt-1 space-y-1 text-[8.5pt] text-slate-800">
-                {education.map((edu) => (
-                  <div key={edu.title}>
-                    <strong>{edu.title}</strong> ({edu.period})
-                    <div className="text-slate-600">{edu.institution}</div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div>
-              <h2 className="border-b border-[#0f294a] pb-0.5 text-[9.5pt] font-bold uppercase tracking-wider text-[#0f294a]">
-                Certifications &amp; Leadership
-              </h2>
-              <div className="mt-1 space-y-1 text-[8.5pt] text-slate-800">
-                {certifications.map((cert) => (
-                  <div key={cert.title}>
-                    <strong>{cert.title}</strong> ({cert.year})
-                    <div className="text-slate-600">{cert.issuer}</div>
-                  </div>
-                ))}
-              </div>
-            </div>
           </div>
         </div>
       </div>
